@@ -1,4 +1,11 @@
 fn main() {
-    println!("Wellcome to Rust Programming!");
-    println!("I am learning Rust fundamentals.");
+    println!("==============================");
+    println!("DEVELOPER INTRODUCTION");
+    println!("==============================");
+    println!("Name: John Doe");
+    println!("Role: Software Developer");
+    println!("Language: Rust");
+    println!("OS: Fedora Workstation");
+    println!("Goal: Master Rust Fundamentals");
+    println!("==============================");
 }
