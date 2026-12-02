@@ -1,1 +1,0 @@
-/home/herudev/Project/rust-fundamental/level-01/module-01-introduction/hello-rust/target/debug/hello-rust: /home/herudev/Project/rust-fundamental/level-01/module-01-introduction/hello-rust/src/main.rs
